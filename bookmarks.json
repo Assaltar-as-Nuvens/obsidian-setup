@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "type": "graph",
+      "ctime": 1775492628564,
+      "title": "NOC: Visão PIBIC",
+      "options": {
+        "collapse-filter": false,
+        "search": "-tag:#book -tag:#waypoint -tag:#setup -path:\"20_Areas/Unicamp\" -path:\"80_Templates\" -path:\"90_Arquivo\" -file:\"MOC - \"",
+        "showTags": true,
+        "showAttachments": false,
+        "hideUnresolved": false,
+        "showOrphans": false,
+        "collapse-color-groups": false,
+        "colorGroups": [
+          {
+            "query": "path:10_Projetos/@Assaltar_as_Nuvens  ",
+            "color": {
+              "a": 1,
+              "rgb": 14427381
+            }
+          },
+          {
+            "query": "path:10_Projetos/IC_Colonialismo_Digital  ",
+            "color": {
+              "a": 1,
+              "rgb": 1293971
+            }
+          },
+          {
+            "query": "path:30_Zettelkasten  ",
+            "color": {
+              "a": 1,
+              "rgb": 16542493
+            }
+          },
+          {
+            "query": "path:50_Fontes  ",
+            "color": {
+              "a": 1,
+              "rgb": 5104127
+            }
+          }
+        ],
+        "collapse-display": false,
+        "showArrow": false,
+        "textFadeMultiplier": 0,
+        "nodeSizeMultiplier": 1.55383680555556,
+        "lineSizeMultiplier": 1.29777777777778,
+        "collapse-forces": false,
+        "centerStrength": 0.518713248970312,
+        "repelStrength": 13.4704861111111,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 1.297653832234107,
+        "close": false
+      }
+    }
+  ]
+}

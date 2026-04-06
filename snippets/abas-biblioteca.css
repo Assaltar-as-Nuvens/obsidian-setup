@@ -1,0 +1,77 @@
+/* ============================================================
+   ESTANTE SOBERANA - ROLLBACK PURPLE & TRUE BLACK
+   ============================================================ */
+
+/* Container sem bordas e fundo preto absoluto */
+[data-callout="tabbed"] {
+    outline: none !important;
+    border: none !important;
+    background-color: #000000 !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+[data-callout="tabbed"] > .callout-title {
+    display: none !important;
+}
+
+/* Grid de Botões - Mantém o alinhamento horizontal */
+[data-callout="tabbed"] > .callout-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+    gap: 10px;
+    padding: 15px 0 !important;
+    background-color: #000000 !important;
+}
+
+/* 🔥 HOTFIX: MATA O PONTO VERDE/RÁDIO NATIVO */
+[data-callout="tabbed"] input[type="radio"] {
+    appearance: none !important;
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Estilo dos Botões Roxos (Exatamente como você gostou) */
+[data-callout="tabbed"] > .callout-content label {
+    width: 100%;
+    display: inline-block;
+    padding: 0.6rem 0;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: #3c096c !important; /* Roxo Profundo */
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: 1px solid #5a189a;
+    transition: all 0.2s ease;
+}
+
+/* Botão Ativo (Destaque) */
+[data-callout="tabbed"] > .callout-content label:has(input:checked) {
+    background-color: #7b2cbf !important; /* Roxo Vibrante */
+    border-color: #9d4edd;
+    box-shadow: 0 0 10px rgba(123, 44, 191, 0.4);
+}
+
+/* Lógica de Troca de Aba */
+[data-callout="tabbed"] > .callout-content p:not(:has(label input:checked)) + blockquote {
+    display: none !important;
+}
+
+/* Área do Conteúdo (Cards embaixo) */
+[data-callout="tabbed"] > .callout-content > blockquote {
+    order: 999;
+    grid-column: 1 / -1;
+    background-color: #000000 !important;
+    padding: 20px 0 0 0 !important;
+    margin: 0 !important;
+    border: none !important;
+}
+
+/* Ajuste dos cards no fundo preto */
+.dashboard .cards-item {
+    background-color: #0a0a0a !important;
+    border: 1px solid #1a1a1a !important;
+}

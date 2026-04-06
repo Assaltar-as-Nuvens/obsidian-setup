@@ -1,0 +1,15 @@
+/* Efeito de Shadow Library Radical */
+.cards-cover .cards-item {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Sombra densa */
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Borda sutil neon */
+  border-radius: 4px; /* Cantos levemente arredondados */
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Animação DevOps */
+}
+
+/* Efeito de hover (passar o mouse) */
+.cards-cover .cards-item:hover {
+  transform: translateY(-5px); /* Dá uma "levantada" */
+  box-shadow: 0 8px 15px rgba(35, 255, 138, 0.2); /* Glow verde-neon */
+  border: 1px solid rgba(35, 255, 138, 0.4);
+}

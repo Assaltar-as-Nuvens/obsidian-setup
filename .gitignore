@@ -1,0 +1,6 @@
+workspace.json
+workspace-mobile.json
+graph.json
+backlinks.json
+core-plugins-migration.json
+plugins/obsidian-git/data.json

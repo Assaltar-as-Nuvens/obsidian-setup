@@ -1,0 +1,57 @@
+/* ============================================================
+   TABBED CALLOUTS (ESTANTE SOBERANA)
+   ============================================================ */
+
+.callout[data-callout="tabs"] {
+    --callout-icon: none;
+    --callout-title-padding: 0;
+    --callout-content-padding: 15px;
+    background-color: transparent !important;
+    border: 1px solid var(--background-modifier-border);
+    padding: 0 !important;
+}
+
+/* Esconde o título principal do Callout */
+.callout[data-callout="tabs"] > .callout-title {
+    display: none !important;
+}
+
+/* Orquestra a Lista como Botões (Tabs) */
+.callout[data-callout="tabs"] > .callout-content > ul {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none !important;
+    padding: 10px !important;
+    margin: 0 !important;
+    background-color: var(--background-secondary);
+    border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.callout[data-callout="tabs"] > .callout-content > ul > li {
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Estilo dos Botões (Pills) */
+.callout[data-callout="tabs"] > .callout-content > ul > li strong {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    background-color: var(--background-primary);
+    color: var(--text-muted);
+    border: 1px solid var(--background-modifier-border);
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover e Efeito de "Botão Ativo" */
+.callout[data-callout="tabs"] > .callout-content > ul > li strong:hover {
+    background-color: var(--interactive-accent);
+    color: white;
+    border-color: var(--interactive-accent);
+    transform: translateY(-1px);
+}

@@ -1,0 +1,11 @@
+{
+  "cssTheme": "Minimal",
+  "accentColor": "#278257",
+  "showRibbon": true,
+  "translucency": true,
+  "enabledCssSnippets": [
+    "nav-pills",
+    "estante-buttons",
+    "abas-biblioteca"
+  ]
+}

@@ -1,0 +1,12 @@
+[
+    {
+        "role": "user",
+        "content": "escreva um texto sobre cibernetica",
+        "images": []
+    },
+    {
+        "role": "assistant",
+        "content": "**Síntese Estruturada:**\n\n**Tese Central:** A Cibernética é uma área do conhecimento que estuda a interação entre sistemas e processos humanos e máquinas, explorando como as tecnologias podem ser usadas para melhorar a comunicação e o aprendizado.\n\n**Argumentos de Apoio:**\n\nA Cibernética surgiu na década de 1940 com o trabalho do matemático e engenheiro americano Norbert Wiener, que procurou entender como as tecnologias podiam ser usadas para melhorar a humanidade. Desde então, a área tem evoluído significativamente, incorporando",
+        "images": []
+    }
+]

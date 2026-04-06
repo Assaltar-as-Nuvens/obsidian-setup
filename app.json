@@ -1,0 +1,12 @@
+{
+  "promptDelete": false,
+  "attachmentFolderPath": "81_Assets",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00_Inbox",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "showUnsupportedFiles": false,
+  "trashOption": "local",
+  "showInlineTitle": true,
+  "propertiesInDocument": "hidden"
+}
